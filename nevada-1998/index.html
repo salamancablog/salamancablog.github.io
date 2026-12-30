@@ -22,7 +22,7 @@
       "headline": "Nochevieja de 1998: la gran nevada en Salamanca",
       "description": "Especial documental y hemerográfico sobre la nevada del 31 de diciembre de 1998 en Salamanca con serie horaria de Matacán (NOAA/NCEI), contraste de fuentes y datos abiertos.",
       "datePublished": "2026-12-29",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "inLanguage": "es-ES",
       "author": {
         "@type": "Person",
@@ -44,6 +44,21 @@
         "@type": "DataDownload",
         "encodingFormat": "text/csv",
         "contentUrl": "https://salamancablog.com/nevada-1998/matacan-082020-nochevieja-1998.csv"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "La Nochevieja del 98 en Salamanca | Jubiletas",
+      "description": "Recreación humorística generada con inteligencia artificial en estética de plastilina stop-motion (Full HD) sobre la nevada de Nochevieja de 1998 en Salamanca, basada en los datos reales de Matacán y prensa de la época.",
+      "duration": "PT2M15S",
+      "uploadDate": "2026-12-30T19:00:00+01:00",
+      "inLanguage": "es-ES",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rhl-nWKrtkI",
+      "url": "https://youtu.be/rhl-nWKrtkI",
+      "publisher": {
+        "@type": "Organization",
+        "name": "SalamancaBlog.com",
+        "url": "https://salamancablog.com/"
       }
     }
   ]
@@ -328,15 +343,8 @@
     aspect-ratio: 16 / 9;
     border-radius: 12px;
     overflow: hidden;
-    background: linear-gradient(145deg, #1E293B 0%, #3A1E24 65%, #162436 100%);
+    background: #141923;
     border: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 22px;
-    color: #fff;
   }
   .video-stage iframe {
     position: absolute;
@@ -344,31 +352,6 @@
     width: 100%;
     height: 100%;
     border: 0;
-  }
-  .video-play-icon {
-    width: 60px;
-    height: 42px;
-    border-radius: 11px;
-    background: rgba(200,146,42,0.92);
-    color: #1E1608;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    font-weight: 800;
-    margin-bottom: 12px;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
-  }
-  .video-stage-title {
-    font-size: 16px;
-    font-weight: 700;
-    margin-bottom: 6px;
-    max-width: 380px;
-  }
-  .video-stage-sub {
-    font-size: 12.5px;
-    color: #E2E8F0;
-    max-width: 360px;
   }
   .video-meta .pill {
     display: inline-block;
@@ -675,14 +658,14 @@
   <header class="hero">
     <div class="hero-top">
       <div class="kicker">SalamancaBlog · Especial documental y datos abiertos</div>
-      <div class="hero-badge">Edición abierta v1.0 · 29 dic. 2026</div>
+      <div class="hero-badge">Edición abierta v1.1 · 30 dic. 2026</div>
     </div>
     <h1>Nochevieja de 1998: la gran nevada en Salamanca</h1>
     <p>La tarde del jueves 31 de diciembre de 1998, un temporal de viento y nieve pasó de lluvia moderada a nieve fuerte entre dos partes consecutivos de Matacán (17:00 y 18:00 CET). Este dossier reúne la serie meteorológica abierta, lo que confirma la prensa de la época, lo que sigue pendiente de archivo local y cómo evitar mezclar esta noche con otros episodios de la ciudad.</p>
     <div class="hero-actions">
       <a class="btn-hero gold" href="./matacan-082020-nochevieja-1998.csv" download id="btn-download-csv">Descargar CSV abierto (Matacán)</a>
       <a class="btn-hero" href="#matacan">Ver gráfico y cronología →</a>
-      <a class="btn-hero" href="#video" id="btn-hero-video">Vídeo de Jubiletas</a>
+      <a class="btn-hero" href="#video" id="btn-hero-video">▶ Ver vídeo de Jubiletas</a>
       <button class="btn-hero" type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
     </div>
   </header>
@@ -715,21 +698,19 @@
   <section class="card" id="video">
     <div class="section-head">
       <h2>Recreación humorística: Los Jubiletas</h2>
-      <span>Stop-motion · Basado en los datos reales de este especial</span>
+      <span>Generado con IA (estética stop-motion) · Basado en los datos reales de este especial</span>
     </div>
     <div class="video-card">
       <div class="video-stage" id="youtube-stage">
-        <div class="video-play-icon" aria-hidden="true">▶</div>
-        <div class="video-stage-title">La Nochevieja del 98 en Salamanca | Jubiletas</div>
-        <div class="video-stage-sub" id="youtube-stage-sub">Estreno previsto el 30 de diciembre de 2026 en @SalamancaBlog (1 min 46 s · 1280×720). En cuanto esté publicado en YouTube aparecerá aquí el reproductor y el enlace directo.</div>
+        <iframe src="https://www.youtube-nocookie.com/embed/rhl-nWKrtkI?rel=0" title="La Nochevieja del 98 en Salamanca | Jubiletas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
       </div>
       <div class="video-meta">
-        <span class="pill" id="youtube-pill">Enlace directo · Estreno 30 dic. 2026</span>
+        <span class="pill" id="youtube-pill">Full HD · 2 min 15 s · Estreno 30 dic. 2026 (19:00 h)</span>
         <h3>La cara irónica del mismo episodio</h3>
-        <p>Además del archivo documental, el canal de YouTube de SalamancaBlog publica una pieza corta de 1 min 46 s protagonizada por los dos <em>Jubiletas</em> en animación artesanal de plastilina: un repaso con retranca charra a la ventisca de las seis, la Gran Vía, el apagón, el euro a 166,386 pesetas y los mitos que suelen mezclarse.</p>
-        <p style="font-size:13px; color:var(--muted);"><strong>Aviso editorial:</strong> el vídeo es una <em>recreación humorística</em> con imágenes y audio generados. No sustituye ni simula material histórico real de 1998.</p>
+        <p>Además del archivo documental, el canal de YouTube de SalamancaBlog publica una pieza corta de 2 min 15 s en Full HD protagonizada por los dos <em>Jubiletas</em>, generada con inteligencia artificial con estética de plastilina stop-motion: un repaso con retranca charra a la ventisca de las seis, la Gran Vía, el apagón, el euro a 166,386 pesetas y los mitos que suelen mezclarse.</p>
+        <p style="font-size:13px; color:var(--muted);"><strong>Aviso editorial:</strong> el vídeo es una <em>recreación humorística</em> generada con IA (imagen y audio) en estilo visual stop-motion. No sustituye ni simula material histórico real de 1998.</p>
         <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
-          <a class="btn-primary" id="youtube-link-btn" href="https://www.youtube.com/@SalamancaBlog" target="_blank" rel="noopener noreferrer">Abrir @SalamancaBlog en YouTube →</a>
+          <a class="btn-primary" id="youtube-link-btn" href="https://youtu.be/rhl-nWKrtkI" target="_blank" rel="noopener noreferrer">Ver en YouTube (Full HD) →</a>
           <a class="btn-soft" href="#fuentes">Ver fuentes del guion</a>
         </div>
       </div>
@@ -795,7 +776,6 @@
         </g>
 
         <!-- Shaded documented range 21:00–23:00 (0 to 1 °C) -->
-        <!-- x(21)=68+6*46.6875=348.1, x(23)=68+8*46.6875=441.5 -->
         <rect x="348.1" y="195" width="93.4" height="26.5" rx="4" fill="#3730A3" opacity="0.18" stroke="#3730A3" stroke-width="1.2" stroke-dasharray="3,2"/>
         <text x="394.8" y="187" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3730A3">rango 0–1 °C</text>
 
@@ -809,12 +789,10 @@
         <text x="804" y="132" text-anchor="end" font-size="11" font-weight="800" fill="#8F6412">12 cm suelo</text>
 
         <!-- Temperature polyline 15:00 to 20:00 (exact individual points) -->
-        <!-- x: 15h=68, 16h=114.7, 17h=161.4, 18h=208.1, 19h=254.8, 20h=301.4 -->
-        <!-- y: 6°C=62.5, 5°C=89, 3°C=142, 0°C=221.5 -->
         <polyline fill="none" stroke="#7A1C24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
           points="68,62.5 114.7,89 161.4,142 208.1,221.5 254.8,221.5 301.4,221.5"/>
 
-        <!-- Dashed connector to 00:00 (x=488.2, y=195) -->
+        <!-- Dashed connector to 00:00 -->
         <line x1="301.4" y1="221.5" x2="348.1" y2="208.3" stroke="#7A1C24" stroke-width="1.8" stroke-dasharray="4,4" opacity="0.65"/>
         <line x1="441.5" y1="208.3" x2="488.2" y2="195" stroke="#7A1C24" stroke-width="1.8" stroke-dasharray="4,4" opacity="0.65"/>
 
@@ -1086,7 +1064,7 @@
       <h2>Archivo abierto: qué falta por documentar</h2>
       <span>Transparencia documental · Edición viva</span>
     </div>
-    <p class="lead-note">Esta versión 1.0 se publica únicamente con hechos verificados en abierto. Mientras no se consulten las ediciones impresas del <strong>2 y 3 de enero de 1999</strong> (<em>El Adelanto</em>, <em>La Gaceta Regional</em> y <em>El Norte de Castilla</em>) ni los fondos municipales de Policía Local, Bomberos o Festejos, permanecen abiertos estos cinco puntos:</p>
+    <p class="lead-note">Esta versión 1.1 se publica únicamente con hechos verificados en abierto. Mientras no se consulten las ediciones impresas del <strong>2 y 3 de enero de 1999</strong> (<em>El Adelanto</em>, <em>La Gaceta Regional</em> y <em>El Norte de Castilla</em>) ni los fondos municipales de Policía Local, Bomberos o Festejos, permanecen abiertos estos cinco puntos:</p>
 
     <ul class="checklist">
       <li><strong>1. Hora exacta de cuajado en la capital</strong><span>Matacán registró nieve fuerte a las 18:00, pero no se ha verificado la hora exacta en que empezó a cuajar en el centro urbano.</span></li>
@@ -1156,14 +1134,8 @@ Si tienes foto/vídeo: ¿quién la hizo, existe original/negativo fechado y auto
 </main>
 
 <script>
-  // =========================================================================
-  // CONFIGURACIÓN DEL VÍDEO DE YOUTUBE (Jubiletas)
-  // Cuando publiques el vídeo mañana 30 de diciembre, pega aquí la URL
-  // completa (ej. "https://youtu.be/ABC123xyz45") o solo el ID de 11 caracteres.
-  // Al guardar y subir a GitHub, esta página activará automáticamente el
-  // reproductor embebido (youtube-nocookie.com) y el botón directo al vídeo.
-  // =========================================================================
-  const YOUTUBE_VIDEO_URL = "";
+  // Vídeo de YouTube publicado (estreno programado: 30 dic. 2026, 19:00 h · Full HD · 2 min 15 s)
+  const YOUTUBE_VIDEO_URL = "https://youtu.be/rhl-nWKrtkI";
 
   function extractYouTubeId(input) {
     if (!input) return "";
@@ -1182,20 +1154,15 @@ Si tienes foto/vídeo: ¿quién la hizo, existe original/negativo fechado y auto
     return "";
   }
 
-  (function initYouTube() {
+  (function syncYouTube() {
     const id = extractYouTubeId(YOUTUBE_VIDEO_URL);
     if (!id) return;
-    const watchUrl = "https://www.youtube.com/watch?v=" + id;
     const embedUrl = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0";
     const stage = document.getElementById("youtube-stage");
-    stage.innerHTML = '<iframe src="' + embedUrl + '" title="La Nochevieja del 98 en Salamanca | Jubiletas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>';
-    const btn = document.getElementById("youtube-link-btn");
-    btn.href = watchUrl;
-    btn.textContent = "Ver vídeo en YouTube →";
-    const pill = document.getElementById("youtube-pill");
-    pill.textContent = "Vídeo publicado · 1 min 46 s";
-    const heroBtn = document.getElementById("btn-hero-video");
-    heroBtn.textContent = "▶ Ver vídeo de Jubiletas";
+    const existing = stage.querySelector("iframe");
+    if (!existing || existing.getAttribute("src") !== embedUrl) {
+      stage.innerHTML = '<iframe src="' + embedUrl + '" title="La Nochevieja del 98 en Salamanca | Jubiletas" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>';
+    }
   })();
 
   // Table filter
@@ -1235,7 +1202,7 @@ Si tienes foto/vídeo: ¿quién la hizo, existe original/negativo fechado y auto
   });
 
   bindCopy("copy-cite-btn", "copy-cite-feedback", () => {
-    return "Ávila del Arco, J. M. (2026, 29 de diciembre). Nochevieja de 1998: la gran nevada en Salamanca (Especial documental y serie Matacán NOAA/NCEI 082020-99999). SalamancaBlog.com. https://salamancablog.com/nevada-1998/ (Licencia CC BY 4.0)";
+    return "Ávila del Arco, J. M. (2026, 30 de diciembre). Nochevieja de 1998: la gran nevada en Salamanca (Especial documental y serie Matacán NOAA/NCEI 082020-99999, v1.1). SalamancaBlog.com. https://salamancablog.com/nevada-1998/ (Licencia CC BY 4.0)";
   });
 </script>
 </body>
