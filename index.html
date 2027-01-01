@@ -5,6 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SalamancaBlog.com · Datos, historia y utilidad ciudadana de Salamanca</title>
 <meta name="description" content="Investigaciones documentales, bases de datos interactivas, historia local y recursos verificados de Salamanca capital y provincia.">
+<link rel="canonical" href="https://salamancablog.com/">
+
+<!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="SalamancaBlog.com">
+<meta property="og:title" content="SalamancaBlog.com · Datos, historia y utilidad ciudadana de Salamanca">
+<meta property="og:description" content="Investigaciones documentales, bases de datos interactivas, historia local y recursos verificados de Salamanca capital y provincia.">
+<meta property="og:url" content="https://salamancablog.com/">
+<meta property="og:image" content="https://salamancablog.com/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter / X Cards -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@SalamancaBlog">
+<meta name="twitter:title" content="SalamancaBlog.com · Datos, historia y utilidad ciudadana de Salamanca">
+<meta name="twitter:description" content="Investigaciones documentales, bases de datos interactivas, historia local y recursos verificados de Salamanca capital y provincia.">
+<meta name="twitter:image" content="https://salamancablog.com/portada.jpg">
+
 <style>
   :root {
     --bg: #FAF8F5;
@@ -80,10 +100,10 @@
     display: flex;
     gap: 18px;
     align-items: center;
+    flex-wrap: wrap;
     font-size: 13.5px;
     font-weight: 600;
     color: var(--slate-mid);
-    flex-wrap: wrap;
   }
   .nav-links a {
     text-decoration: none;
@@ -342,9 +362,10 @@
       <span>SalamancaBlog.com</span>
     </a>
     <div class="nav-links">
+      <a href="./nochevieja-2027/">Nochevieja 2027</a>
+      <a href="./nevada-1998/">Nevada 1998</a>
       <a href="./honoris-causa/">Honoris Causa USAL</a>
       <a href="./directorio/">Directorio Esencial</a>
-      <a href="./nevada-1998/">Nevada 1998</a>
       <a href="#redes">Redes</a>
     </div>
   </div>
@@ -354,78 +375,95 @@
   <header class="hero">
     <div class="hero-kicker">Salamanca · Historia, datos y utilidad ciudadana</div>
     <h1>Archivo digital e investigaciones de SalamancaBlog</h1>
-    <p>Bases de datos interactivas, directorios verificados y trabajos documentales sobre Salamanca capital y provincia. Cero relleno y cada dato contrastado con fuentes primarias, en acceso abierto.</p>
+    <p>Bases de datos interactivas, directorios verificados y trabajos documentales sobre Salamanca capital y provincia. Cero relleno y cada dato contrastado con fuentes primarias.</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="./nevada-1998/">Especial Nevada de 1998 →</a>
-      <a class="btn btn-ghost" href="./honoris-causa/">Honoris Causa USAL (1811–2026) →</a>
-      <a class="btn btn-ghost" href="./directorio/">Directorio Esencial (134 recursos) →</a>
+      <a class="btn btn-gold" href="./nochevieja-2027/">Nochevieja 2027 en datos →</a>
+      <a class="btn btn-ghost" href="./honoris-causa/">Honoris Causa USAL (1811–2026)</a>
+      <a class="btn btn-ghost" href="./directorio/">Directorio Esencial</a>
     </div>
   </header>
 
   <div class="section-head">
     <h2>Proyectos y bases de datos</h2>
-    <span>Archivo estático y abierto (CC BY 4.0) · Actualizado 29 dic. 2026</span>
+    <span>Archivo estático y abierto · Actualizado enero 2027</span>
   </div>
 
   <section class="grid">
-    <!-- Proyecto 1: Honoris Causa -->
+    <!-- Proyecto 1: Nochevieja 2027 -->
+    <article class="project-card featured">
+      <div>
+        <div class="card-top">
+          <span class="tag tag-live">Nuevo · Especial de datos</span>
+          <span class="card-date">1 ene. 2027</span>
+        </div>
+        <h3>Nochevieja 2027 en Salamanca: radiografía en datos (2023–2027)</h3>
+        <p>Balance oficial del 1-1-2 (00:00–08:00 h) y crónica policial de la capital. Salamanca baja un 19,5 % en incidencias frente al repunte del 14 % en Castilla y León, con desplazamientos en peleas grupales y ruido.</p>
+        <div class="mini-stats">
+          <span class="mini-stat">33 incidencias (-19,5 %)</span>
+          <span class="mini-stat">Serie 2023–2027</span>
+          <span class="mini-stat">Gráficos interactivos</span>
+          <span class="mini-stat">Crónica capital</span>
+        </div>
+      </div>
+      <a class="card-link" href="./nochevieja-2027/">Abrir especial Nochevieja 2027 →</a>
+    </article>
+
+    <!-- Proyecto 2: Nevada 1998 -->
+    <article class="project-card featured">
+      <div>
+        <div class="card-top">
+          <span class="tag tag-live">Especial disponible</span>
+          <span class="card-date">Dic. 2026</span>
+        </div>
+        <h3>Nochevieja de 1998: la gran nevada en Salamanca</h3>
+        <p>Especial documental y hemerográfico sobre la nevada histórica del 31 de diciembre de 1998 en Salamanca, con cronología horaria de Matacán (NOAA/NCEI), contraste de fuentes y datos abiertos.</p>
+        <div class="mini-stats">
+          <span class="mini-stat">Serie horaria Matacán</span>
+          <span class="mini-stat">CSV abierto</span>
+          <span class="mini-stat">Archivo local</span>
+        </div>
+      </div>
+      <a class="card-link" href="./nevada-1998/">Abrir especial Nevada 1998 →</a>
+    </article>
+
+    <!-- Proyecto 3: Honoris Causa -->
     <article class="project-card featured">
       <div>
         <div class="card-top">
           <span class="tag tag-live">Interactivo disponible</span>
-          <span class="card-date">v1.1 · dic. 2026</span>
+          <span class="card-date">Corte: dic. 2026</span>
         </div>
         <h3>Doctores Honoris Causa de la USAL (1811–2026)</h3>
-        <p>Reconstrucción documental de más de un siglo de distinciones en el Estudio salmantino cruzando Gredos, Secretaría General y Comunicación USAL. Incluye los casos de Paul Thiébault (1811) y Muhammad Yunus (2006) fuera del cómputo moderno.</p>
+        <p>Reconstrucción documental de más de un siglo de distinciones en el Estudio salmantino cruzando Gredos, Secretaría General y Comunicación USAL. Incluye el caso de Paul Thiébault (1811) fuera de la serie moderna.</p>
         <div class="mini-stats">
           <span class="mini-stat">171 serie moderna</span>
           <span class="mini-stat">16 Premios Nobel</span>
           <span class="mini-stat">14 mujeres</span>
-          <span class="mini-stat">PDF + CSV abierto</span>
+          <span class="mini-stat">4 gráficos SVG</span>
         </div>
       </div>
       <a class="card-link" href="./honoris-causa/">Entrar al explorador interactivo →</a>
     </article>
 
-    <!-- Proyecto 2: Directorio Esencial -->
+    <!-- Proyecto 4: Directorio Esencial -->
     <article class="project-card secondary">
       <div>
         <div class="card-top">
-          <span class="tag tag-guide">Interactivo disponible</span>
-          <span class="card-date">v1.2 · dic. 2026</span>
+          <span class="tag tag-guide">Guía de referencia</span>
+          <span class="card-date">Versión 2 · nov. 2026</span>
         </div>
         <h3>Directorio Esencial de Salamanca</h3>
-        <p>Catálogo interactivo con buscador de organismos públicos, servicios ciudadanos, sanidad, movilidad, patrimonio, comarcas provinciales, gastronomía, joyas digitales de datos abiertos y 6 alertas vigentes para 2026–2027.</p>
+        <p>Catálogo curado de organismos públicos, servicios cotidianos, sanidad, movilidad, patrimonio, comarcas provinciales, gastronomía y avisos prácticos (ZBE, entrada unificada USAL, reservas obligatorias).</p>
         <div class="mini-stats">
-          <span class="mini-stat">134 recursos verificados</span>
-          <span class="mini-stat">11 joyas digitales</span>
-          <span class="mini-stat">4 cuadros rápidos</span>
-          <span class="mini-stat">PDF + CSV abierto</span>
+          <span class="mini-stat">133 recursos verificados</span>
+          <span class="mini-stat">12 bloques temáticos</span>
+          <span class="mini-stat">Capital y provincia</span>
         </div>
       </div>
-      <a class="card-link" href="./directorio/">Abrir Directorio interactivo →</a>
+      <a class="card-link" href="./directorio/">Abrir ficha del Directorio →</a>
     </article>
 
-    <!-- Proyecto 3: Nevada 1998 (ACTIVADO) -->
-    <article class="project-card featured">
-      <div>
-        <div class="card-top">
-          <span class="tag tag-live">Especial disponible</span>
-          <span class="card-date">v1.0 · dic. 2026</span>
-        </div>
-        <h3>Nochevieja de 1998: la gran nevada en Salamanca</h3>
-        <p>Especial documental y hemerográfico sobre la nevada histórica del 31 de diciembre de 1998 en Salamanca, con cronología horaria de Matacán (NOAA/NCEI), fuentes contrastadas, archivo abierto y pieza humorística de los Jubiletas.</p>
-        <div class="mini-stats">
-          <span class="mini-stat">18:00 · nieve fuerte</span>
-          <span class="mini-stat">12 cm a las 07:00</span>
-          <span class="mini-stat">CSV abierto (NOAA)</span>
-          <span class="mini-stat">Vídeo Jubiletas</span>
-        </div>
-      </div>
-      <a class="card-link" href="./nevada-1998/">Abrir especial documental →</a>
-    </article>
-
-    <!-- Proyecto 4: Prensa Histórica -->
+    <!-- Proyecto 5: Prensa Histórica -->
     <article class="project-card upcoming">
       <div>
         <div class="card-top">
@@ -446,14 +484,14 @@
       <p>Hilos documentados, historia local, utilidad ciudadana y humor charro.</p>
     </div>
     <div class="social-links">
-      <a class="social-pill" href="https://x.com/SalamancaBlog" target="_blank" rel="noopener noreferrer">X · @SalamancaBlog</a>
-      <a class="social-pill" href="https://www.instagram.com/salamancablog" target="_blank" rel="noopener noreferrer">Instagram · @salamancablog</a>
-      <a class="social-pill" href="https://www.youtube.com/@SalamancaBlog" target="_blank" rel="noopener noreferrer">YouTube · @SalamancaBlog</a>
+      <a class="social-pill" href="https://x.com/SalamancaBlog" target="_blank" rel="noopener noreferrer">𝕏 @SalamancaBlog</a>
+      <a class="social-pill" href="https://www.instagram.com/salamancablog" target="_blank" rel="noopener noreferrer">Instagram @salamancablog</a>
+      <a class="social-pill" href="https://www.youtube.com/@SalamancaBlog" target="_blank" rel="noopener noreferrer">YouTube @SalamancaBlog</a>
     </div>
   </section>
 
   <footer>
-    <strong>SalamancaBlog.com</strong> · Juan Miguel Ávila del Arco y Diana Ávila Marcos · Datos abiertos bajo licencia CC BY 4.0 · Alojamiento estático en GitHub Pages.
+    <strong>SalamancaBlog.com</strong> · Alojamiento estático en GitHub Pages · Datos verificados sobre Salamanca capital y provincia.
   </footer>
 </main>
 
